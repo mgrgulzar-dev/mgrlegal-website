@@ -1,0 +1,9 @@
+[build]
+  publish = "."
+  # No build command needed for pure static site yet
+  # Later we can add a generator if required
+
+[[redirects]]
+  from = "/admin"
+  to = "/admin/index.html"
+  status = 200
